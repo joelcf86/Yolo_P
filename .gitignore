@@ -1,0 +1,57 @@
+# Datos generados
+data_raw/
+data_labeled/images/*
+data_augmented/
+dataset/
+results/
+runs/
+weights/
+models/
+logs/
+*.cache
+
+# Modelos pre-entrenados
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+yolov8l.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sistema
+.env
+*.log
+Thumbs.db
